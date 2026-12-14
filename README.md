@@ -1,2 +1,2 @@
-# M-DULO-4-Sistema-de-Gesti-n-Acad-mica-SIGA-E
+# MODULO-4-Sistema-de-Gestion-Academica-SIGA-E
 Proyecto académico-EXPERIENCIAS FORMATIVAS EN SITUACIONES REALES DE TRABAJO (EFSRT)
